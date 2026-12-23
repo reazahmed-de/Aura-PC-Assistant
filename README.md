@@ -7,20 +7,21 @@
 
 <br>
 
-[![Latest version](https://img.shields.io/github/v/release/reazahmed-de/lumen-releases?style=flat-square&label=version&color=14161a)](https://github.com/reazahmed-de/lumen-releases/releases/latest)
-[![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-0a66c2?style=flat-square&logo=windows11&logoColor=white)](#install)
-[![Undo](https://img.shields.io/badge/every%20change-undoable-6c5ce0?style=flat-square)](#safe-by-design)
-[![Privacy](https://img.shields.io/badge/runs-on%20your%20PC-2f9e6f?style=flat-square)](#privacy)
+[![Latest version](https://img.shields.io/github/v/release/reazahmed-de/Aura-PC-Assistant?style=flat-square&label=version&color=10191b)](https://github.com/reazahmed-de/Aura-PC-Assistant/releases/latest)
+[![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%C2%B7%2011-10191b?style=flat-square&logo=windows11&logoColor=white)](#install)
+[![Undo](https://img.shields.io/badge/every%20change-undoable-10191b?style=flat-square)](#safe-by-design)
+[![Privacy](https://img.shields.io/badge/runs-on%20your%20PC-10191b?style=flat-square)](#privacy)
 
-**[Download for Windows](https://github.com/reazahmed-de/lumen-releases/releases/latest)** &nbsp;·&nbsp; [What it does](#what-aura-does) &nbsp;·&nbsp; [Measured results](#measured-not-promised) &nbsp;·&nbsp; [Safety](#safe-by-design) &nbsp;·&nbsp; [FAQ](#faq)
+**[Download for Windows](https://github.com/reazahmed-de/Aura-PC-Assistant/releases/latest)** &nbsp;·&nbsp; [What it does](#what-aura-does) &nbsp;·&nbsp; [Measured results](#measured-not-promised) &nbsp;·&nbsp; [Safety](#safe-by-design) &nbsp;·&nbsp; [FAQ](#faq) &nbsp;·&nbsp; [What's new](#whats-new)
 
 </div>
 
 <br>
 
 <p align="center">
-  <img src="docs/screenshots/overview.png" alt="Aura overview: health score, startup, network, storage, power, stability and battery at a glance" width="92%">
+  <img src="docs/screenshots/home.png" alt="Aura Home: a globe with this PC's own numbers around it, one sentence, and the two things worth doing" width="92%">
 </p>
+<p align="center"><sub>One sentence about your PC, and only what is worth doing. Numbers in the pictures are examples.</sub></p>
 
 Most "PC optimizers" scare you with a red number, clean the registry, and ask for money. Aura does the opposite: it **explains** what is actually slowing your PC, fixes only what is safe, **measures** whether the fix helped, and lets you **undo every single change** - one by one, or all at once.
 
@@ -35,7 +36,7 @@ Most "PC optimizers" scare you with a red number, clean the registry, and ask fo
 <td width="33%" valign="top">
 
 ### 🛟 It undoes
-Every change is written to a journal with its old value. History shows it, **Undo** puts it back, and **Undo everything Aura did** restores the PC exactly as it was.
+Every change is written to a journal with its old value. The **Undo** page shows it and puts it back, and **Undo everything Aura did** restores the PC exactly as it was.
 
 </td>
 <td width="33%" valign="top">
@@ -53,30 +54,30 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 
 | | Area | In one line |
 |---|---|---|
+| 💬 | **Ask Aura** | Type a question like "why is my fan so loud?" and get an answer from your own PC, with a one-click fix where there is one. |
 | ⚡ | **Live** | Why your PC is slow right now, a background tamer that calms busy background apps, and an auto game mode. |
 | 🚀 | **Boot doctor** | Where every second of your start goes - BIOS, Windows, sign-in, apps - and one-click fixes that are measured afterwards. |
 | 🧩 | **Startup** | Turn apps off, or start them **later**: one at a time, once the PC is calm. |
 | 📦 | **Apps** | Update all apps in one click, and uninstall cleanly - leftovers included. |
-| 🗂️ | **Storage** | Safe junk cleaning every hour, big and duplicate files (to the Recycle Bin only). |
+| 🗂️ | **Storage** | Safe junk cleaning every hour, browser history cleared on close if you want it, big and duplicate files (to the Recycle Bin only). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
+| 🎧 | **Save CPU & RAM Usage** | A button under YouTube videos: hides the page and keeps the sound playing, next video included. |
 | 🏎️ | **Shield Speed** | Faster browsing on any site: links open almost instantly, videos stop autoplaying, YouTube picks formats your PC plays without strain, and Aura warns you about a background tab that eats your CPU. |
 | 🛡️ | **Security** | Encrypted DNS, risky leftovers, broken registry entries with a provable fault - never "registry cleaning". |
 
 <table>
 <tr>
-<td width="50%"><img src="docs/screenshots/boot-doctor.png" alt="Boot doctor: phases of the last start, trend of the last 10 starts and one-click fixes"><br><sub><b>Boot doctor</b> - the last start split into phases, the trend of the last 10, and what to do about it.</sub></td>
-<td width="50%"><img src="docs/screenshots/power-cooling.png" alt="Power page with smart cooling and power fixes"><br><sub><b>Power & cooling</b> - live temperatures, smart cooling that never slows the app you are using.</sub></td>
+<td width="50%"><img src="docs/screenshots/speed.png" alt="Speed page"><br><sub><b>Speed</b> - what slows this PC now, at startup and online.</sub></td>
+<td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, big files and what fills the drive.</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/screenshots/shield.png" alt="Aura Shield page: ads, trackers and YouTube ads blocked today, filter lists, per-site pause"><br><sub><b>Aura Shield</b> - ads, trackers and YouTube ads blocked in every browser, with a per-site pause and Speed switches.</sub></td>
+<td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safety, privacy and Windows repair.</sub></td>
+<td width="50%"><img src="docs/screenshots/shield.png" alt="Aura Shield page"><br><sub><b>Aura Shield</b> - ads and trackers blocked in every browser, with a pause per site.</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/screenshots/shield-extras.png" alt="Shield extras: Speed switches (instant links, no autoplay videos, YouTube light, heavy tab warning), sponsor skip, zap anything, sponsored posts, ads in apps, self-healing, AI helper"><br><sub><b>Shield extras</b> - Speed for every site, sponsor skip, zap anything, sponsored-post hiding and self-healing fixes.</sub></td>
-</tr>
-<tr>
-<td colspan="2"><img src="docs/screenshots/history-proof.png" alt="History page: what changed since Aura started, every scan, and undo"><br><sub><b>History</b> - what improved since Aura started, every scan, and <b>Undo everything Aura did</b>.</sub></td>
+<td colspan="2"><img src="docs/screenshots/startup.png" alt="Startup page: the last start split into phases, the last 10 starts, and what to do about it"><br><sub><b>Boot doctor</b> - the last start split into phases, the last 10 starts, and what to do about it.</sub></td>
 </tr>
 </table>
 
@@ -113,7 +114,8 @@ flowchart LR
 <summary><b>What Aura never touches</b></summary>
 <br>
 
-- Your files, browser passwords, cookies and history
+- Your own files (only the ones you pick yourself), browser passwords and bookmarks
+- Browser history and downloads list - unless you switch on "Clear browser history on close"
 - Windows Defender, Windows Update service settings, the page file, SysMain/Prefetch - for these Aura only shows step-by-step guides
 - System folders, the driver store, Memory Integrity
 - Services are never set to *Disabled* - at most "start when needed"
@@ -125,7 +127,7 @@ flowchart LR
 <summary><b>How undo works</b></summary>
 <br>
 
-Before every change Aura writes a journal entry with the old value - registry values, power settings, services, scheduled tasks, startup entries, boot settings. Removed leftovers go to a quarantine for 7 days. **History → Undo** reverses one set of changes; **Undo everything Aura did** reverses all of them, newest first. Big changes (uninstalls, drivers, Windows features) also get a Windows restore point first.
+Before every change Aura writes a journal entry with the old value - registry values, power settings, services, scheduled tasks, startup entries, boot settings. Removed leftovers go to a quarantine for 7 days. **Undo** reverses one set of changes; **Undo everything Aura did** reverses all of them, newest first. Big changes (uninstalls, drivers, Windows features) also get a Windows restore point first.
 
 </details>
 
@@ -141,9 +143,9 @@ One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart coo
 
 ## Install
 
-1. Download **`Aura-Setup-x.y.z.exe`** from the [latest release](https://github.com/reazahmed-de/lumen-releases/releases/latest).
+1. Download **`Aura-Setup-x.y.z.exe`** from the [latest release](https://github.com/reazahmed-de/Aura-PC-Assistant/releases/latest).
 2. Run it. Windows may show *"Windows protected your PC"* the first time - click **More info → Run anyway**.
-3. Press **Scan**. Nothing changes until you press a fix.
+3. Aura looks at your PC and shows what is worth doing. Nothing changes until you press a fix.
 
 Aura keeps itself up to date: small improvements arrive within minutes, without a restart; bigger releases install the next time Aura is idle.
 
@@ -151,7 +153,7 @@ Aura keeps itself up to date: small improvements arrive within minutes, without 
 
 ## Privacy
 
-Aura works fully offline. If you switch on **Help improve Aura** (About page), it sends one anonymous report a week: PC model, Windows version, speed numbers, which fixes worked or failed, and Aura's own error messages - with user paths and the PC name removed. Never your name, files, apps, browsing or passwords. The data is private to the developer, kept for at most 26 reports per PC, and **Delete my shared data** removes all of it.
+Aura works fully offline. Only if you add your own AI key, the questions you type in Ask Aura and a few numbers about your PC go to that AI service. If you switch on **Help improve Aura** (Settings), it sends one anonymous report a week: PC model, Windows version, speed numbers, which fixes worked or failed, and Aura's own error messages - with user paths and the PC name removed. Never your name, files, apps, browsing or passwords. The data is private to the developer, kept for at most 26 reports per PC, and **Delete my shared data** removes all of it.
 
 ## FAQ
 
@@ -170,7 +172,7 @@ No. Registry "cleaning" does not make Windows faster and can break apps. Aura on
 <details>
 <summary><b>Can I undo everything?</b></summary>
 <br>
-Yes - each change individually in History, or all at once with <b>Undo everything Aura did</b>. Cleaned junk files are the only exception: they were junk.
+Yes - each change individually on the Undo page, or all at once with <b>Undo everything Aura did</b>. Cleaned junk files are the only exception: they were junk.
 </details>
 
 <details>
@@ -193,6 +195,24 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 
 <br>
 
+## What's new
+
+### 1.0.12 - 23 December 2026
+- **New logo and app icon.** Every letter is drawn by hand for Aura.
+- **New look.** A living globe with your PC's own numbers, six words at the top, and one clear next step.
+- **Ask Aura.** Ask in your own words and fix it with one click.
+- **YouTube.** Videos start faster, the next video plays with sound, and *Save CPU & RAM Usage* keeps the sound playing while the page is hidden.
+- **Updates.** Aura lists every app Windows knows an update for, and its own updates arrive more reliably.
+- **Snappier menus.** An optional speed fix, and you can undo it.
+
+### 1.0.11 - 10 December 2026
+- Aura got its name (it was called Lumen) and installs for everyone who uses the PC.
+
+Older versions are on the [releases page](https://github.com/reazahmed-de/Aura-PC-Assistant/releases).
+
+<br>
+
 <div align="center">
+<img src="docs/assets/icon.png" alt="Aura app icon" width="72"><br><br>
 <sub>© 2026 Mr.Rizzz · All rights reserved</sub>
 </div>

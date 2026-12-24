@@ -60,6 +60,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 🧩 | **Startup** | Turn apps off, or start them **later**: one at a time, once the PC is calm. |
 | 📦 | **Apps** | Update all apps in one click, and uninstall cleanly - leftovers included. |
 | 🗂️ | **Storage** | Cleans by itself: temp folders every hour, Windows Disk Clean-up without its window, and browser history on close if you want it. Finds big and duplicate files (to the Recycle Bin only). |
+| 💽 | **Disk doctor** | Says in plain words why the disk is slow or at 100%, cares for the drives every week, and warns you when a drive reports that it is failing. [More](#disk-doctor). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
@@ -70,7 +71,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/speed.png" alt="Speed page"><br><sub><b>Speed</b> - what slows this PC now, at startup and online.</sub></td>
-<td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, big files and what fills the drive.</sub></td>
+<td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, big files, what fills the drive, and the disk doctor.</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safety, privacy and Windows repair.</sub></td>
@@ -154,6 +155,23 @@ On from the start, one switch turns it off. Aura cleans while you are not using 
 
 <sub>The whole Recent list is emptied only when "Clear history" is on; otherwise only entries older than 3 days go. While an installer runs, temp files wait 2 days.</sub>
 
+## Disk doctor
+
+Disk at 100%, or folders that open slowly? Aura looks for the real reason and says it in one sentence.
+
+<p align="center"><img src="docs/screenshots/disk.png" alt="Disk doctor page: three problems in plain words, each with a button" width="80%"></p>
+
+| Aura finds | What happens |
+|---|---|
+| **A drive that is failing** | It tells you to back up now, and leaves that drive alone |
+| **Errors in the file system** | One click starts Windows' own repair. Drive C: may need a restart |
+| **An app that keeps the disk at its limit** | It names the app. Background apps wait until the disk is free again |
+| **Full memory, or a full drive C:** | It shows what fills it |
+| **Drives not optimised for weeks** | Done by itself once a week while you are away, or with one click |
+| **Big folders or dead network drives that slow File Explorer** | One click, and you can undo it |
+
+It checks once a day; you can also press **Check now**. SSDs get TRIM only, never a defrag. Hard drives use Windows' own optimiser.
+
 ---
 
 ## Install
@@ -213,6 +231,7 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 ## What's new
 
 ### Live updates - 24 December 2026
+- **Disk doctor.** Finds why the disk is slow or at 100%, and cares for your drives every week. [See what it finds](#disk-doctor).
 - **Cleans by itself, now with Disk Clean-up.** Temp folders every hour, Windows Disk Clean-up and the Recent files list too. [See what goes and when](#cleans-by-itself).
 - **YouTube keeps playing.** A video that stops although you did not pause it goes on by itself.
 

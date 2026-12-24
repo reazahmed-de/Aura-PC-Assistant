@@ -64,6 +64,8 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
+| 🛑 | **Safe browsing** | Warns you before known fake and virus sites open, and stops you before you type a password on a page it finds suspicious. [More](#safe-browsing). |
+| 🧾 | **Install receipt** | After you install a program, shows what else came with it. You pick what to remove. |
 | 🎧 | **Save CPU & RAM Usage** | A button under YouTube videos: hides the page and keeps the sound playing, next video included. |
 | 🏎️ | **Shield Speed** | Faster browsing on any site: links open almost instantly, videos stop autoplaying, YouTube picks formats your PC plays without strain, and Aura warns you about a background tab that eats your CPU. |
 | 🛡️ | **Security** | Encrypted DNS, risky leftovers, broken registry entries with a provable fault - never "registry cleaning". |
@@ -74,7 +76,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, big files, what fills the drive, and the disk doctor.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safety, privacy and Windows repair.</sub></td>
+<td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safe browsing, install receipt, privacy and Windows repair.</sub></td>
 <td width="50%"><img src="docs/screenshots/shield.png" alt="Aura Shield page"><br><sub><b>Aura Shield</b> - ads and trackers blocked in every browser, with a pause per site.</sub></td>
 </tr>
 <tr>
@@ -172,6 +174,32 @@ Disk at 100%, or folders that open slowly? Aura looks for the real reason and sa
 
 It checks once a day; you can also press **Check now**. SSDs get TRIM only, never a defrag. Hard drives use Windows' own optimiser.
 
+## Safe browsing
+
+Fake shops, copied sign-in pages, virus downloads: Aura warns you before they can do harm. It is part of Aura Shield and works while Shield is on.
+
+<p align="center"><img src="docs/screenshots/warning.png" alt="Aura's warning page: Better not open this. It names the site, gives the reason and offers Go back" width="80%"></p>
+
+| When | What Aura does |
+|---|---|
+| **You open a site from a danger list** | A full warning page appears before anything from the site loads. The public lists hold about 166,000 sites and are refreshed daily |
+| **A site copies a known name**, like `paypa1.com` | One line at the top tells you which site is the real one |
+| **A sign-in page looks fake** | Aura checks the open page itself, even when the site is on no list. It stops you before you type a password or card number |
+| **A page wants you to press Win + R and paste something** | Aura tells you it is a trick that installs a virus |
+| **A risky site sends you a program** | Aura asks first |
+| **You search the web** | A dot behind each result: green is well known, grey is not well known, yellow means be careful, red is on a danger list. Click a dot to see why |
+| **A download page is full of ad buttons** | The real button gets a green frame and the ad buttons fade |
+
+**You decide.** Every warning can be passed: open the site once, or always trust it. Each part has its own switch.
+
+<p align="center"><img src="docs/screenshots/safe.png" alt="Safe browsing page in Aura with a switch for each part" width="80%"></p>
+
+**Private.** The lists are downloaded to your PC and compared there, so nobody learns which sites you visit. Aura sees that you are in a password box, never what you type.
+
+**Honest limits.** In our test on 24 December 2026, the lists caught 284 of 300 newly reported fake sites. The page check, tested without the lists, caught 3 of 12 fake sign-in pages and raised no false alarm on 91 normal ones. So new fakes can still get through, and now and then a normal site is on a list by mistake. Keep Windows Defender on; Aura does not replace it.
+
+<sub>Lists: <a href="https://gitlab.com/malware-filter/phishing-filter">phishing-filter</a> and <a href="https://gitlab.com/malware-filter/urlhaus-filter">urlhaus-filter</a> by malware-filter, <a href="https://phishing.army">Phishing Army</a>, <a href="https://github.com/uBlockOrigin/uAssets">uBlock Origin badware risks</a>. Well-known sites: <a href="https://tranco-list.eu">Tranco</a>.</sub>
+
 ---
 
 ## Install
@@ -211,7 +239,7 @@ Yes - each change individually on the Undo page, or all at once with <b>Undo eve
 <details>
 <summary><b>How does Aura Shield work, and is it safe?</b></summary>
 <br>
-Shield is a small filter that runs only on your PC (127.0.0.1). Browsers reach it through a Windows proxy setting, and it uses a certificate made only for your PC so it can filter secure pages. Banking, payment, government and sign-in pages skip the filter. If Shield stops, your internet keeps working without it. Switching it off removes the proxy setting, the certificate and the Firefox setting again. Nothing you browse leaves your PC.
+Shield is a small filter that runs only on your PC (127.0.0.1). Browsers reach it through a Windows proxy setting, and it uses a certificate made only for your PC so it can filter secure pages. The real banking, payment, government and big sign-in sites Aura knows skip the filter. Any other site with "bank" in its name is only compared with the danger lists by name and is never opened by the filter, unless it is on one of them. If Shield stops, your internet keeps working without it. Switching it off removes the proxy setting, the certificate and the Firefox setting again. Nothing you browse leaves your PC.
 </details>
 
 <details>
@@ -231,6 +259,8 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 ## What's new
 
 ### Live updates - 24 December 2026
+- **Safe browsing.** Warns before fake and virus sites, guards your passwords, and puts a dot behind every search result. [See how it works](#safe-browsing).
+- **Install receipt.** Shows what else came with a program you installed.
 - **Disk doctor.** Finds why the disk is slow or at 100%, and cares for your drives every week. [See what it finds](#disk-doctor).
 - **Cleans by itself, now with Disk Clean-up.** Temp folders every hour, Windows Disk Clean-up and the Recent files list too. [See what goes and when](#cleans-by-itself).
 - **YouTube keeps playing.** A video that stops although you did not pause it goes on by itself.

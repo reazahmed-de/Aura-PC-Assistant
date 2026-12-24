@@ -59,7 +59,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 🚀 | **Boot doctor** | Where every second of your start goes - BIOS, Windows, sign-in, apps - and one-click fixes that are measured afterwards. |
 | 🧩 | **Startup** | Turn apps off, or start them **later**: one at a time, once the PC is calm. |
 | 📦 | **Apps** | Update all apps in one click, and uninstall cleanly - leftovers included. |
-| 🗂️ | **Storage** | Safe junk cleaning every hour, browser history cleared on close if you want it, big and duplicate files (to the Recycle Bin only). |
+| 🗂️ | **Storage** | Cleans by itself: temp folders every hour, Windows Disk Clean-up without its window, and browser history on close if you want it. Finds big and duplicate files (to the Recycle Bin only). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
@@ -135,9 +135,24 @@ Before every change Aura writes a journal entry with the old value - registry va
 <summary><b>What runs in the background</b></summary>
 <br>
 
-One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart cooling, the background tamer, game detection, change watch and a light 30-second recorder for "This week". Auto-clean runs hourly, autopilot every 2 hours with safe, undoable fixes only. Everything pauses while you play.
+One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart cooling, the background tamer, game detection, change watch and a light 30-second recorder for "This week". Auto-clean runs hourly while you are away from the PC, autopilot every 2 hours with safe, undoable fixes only. Everything pauses while you play.
 
 </details>
+
+## Cleans by itself
+
+On from the start, one switch turns it off. Aura cleans while you are not using the PC, in a few seconds, without opening a window.
+
+| When | What goes |
+|---|---|
+| **Every hour** | Your temp folder (files older than 1 hour) and Windows' own temp folder (older than 3 hours) |
+| **Every 2 hours** | Temporary internet files older than a day, Delivery Optimization files, and the Recent files list |
+| **Once a week** | Windows update clean-up, Defender leftovers, downloaded program files, error reports, shader cache, thumbnails |
+| **After 3 days** | Files in the Recycle Bin, so a mistake can still be brought back |
+
+**What it never touches:** your documents, pictures and downloads, drivers, language files, the previous Windows version, and files a program is using. The weekly part uses Windows' own cleaners. Disk Clean-up works on the Windows drive only.
+
+<sub>The whole Recent list is emptied only when "Clear history" is on; otherwise only entries older than 3 days go. While an installer runs, temp files wait 2 days.</sub>
 
 ---
 
@@ -196,6 +211,10 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 <br>
 
 ## What's new
+
+### Live updates - 24 December 2026
+- **Cleans by itself, now with Disk Clean-up.** Temp folders every hour, Windows Disk Clean-up and the Recent files list too. [See what goes and when](#cleans-by-itself).
+- **YouTube keeps playing.** A video that stops although you did not pause it goes on by itself.
 
 ### 1.0.12 - 23 December 2026
 - **New logo and app icon.** Every letter is drawn by hand for Aura.

@@ -5,6 +5,10 @@
   <img alt="Aura - PC Assistant. Finds what slows your PC. Fixes it safely. Undoes anything, with one click." src="docs/assets/banner-light.svg" width="100%">
 </picture>
 
+<h1>Aura: free PC assistant for Windows 10 and 11</h1>
+
+<b>Speed up and debloat Windows, block ads in every browser, stop fake sites, and close adult sites in a kind way.</b>
+
 <br>
 
 [![Latest version](https://img.shields.io/github/v/release/reazahmed-de/Aura-PC-Assistant?style=flat-square&label=version&color=10191b)](https://github.com/reazahmed-de/Aura-PC-Assistant/releases/latest)
@@ -22,6 +26,8 @@
   <img src="docs/screenshots/home.png" alt="Aura Home: a globe with this PC's own numbers around it, one sentence, and the two things worth doing" width="92%">
 </p>
 <p align="center"><sub>One sentence about your PC, and only what is worth doing. Numbers in the pictures are examples.</sub></p>
+
+**Aura is a free Windows app** that works as a PC optimizer, debloater, system-wide ad blocker and porn blocker in one place, in plain words.
 
 Most "PC optimizers" scare you with a red number, clean the registry, and ask for money. Aura does the opposite: it **explains** what is actually slowing your PC, fixes only what is safe, **measures** whether the fix helped, and lets you **undo every single change** - one by one, or all at once.
 
@@ -66,6 +72,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
 | 🛑 | **Safe browsing** | Warns you before known fake and virus sites open, and stops you before you type a password on a page it finds suspicious. [More](#safe-browsing). |
+| 🌄 | **Adult site protection** | A porn blocker that does not judge: a real photo and one kind sentence open in place of the site. Off until you want it. [More](#adult-site-protection). |
 | 🧾 | **Install receipt** | After you install a program, shows what else came with it. You pick what to remove. |
 | 🎧 | **Save CPU & RAM Usage** | A button under YouTube videos: hides the page and keeps the sound playing, next video included. |
 | 🏎️ | **Shield Speed** | Faster browsing on any site: links open almost instantly, videos stop autoplaying, YouTube picks formats your PC plays without strain, and Aura warns you about a background tab that eats your CPU. |
@@ -77,7 +84,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, Windows extras, what fills the drive, and the disk doctor.</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safe browsing, install receipt, privacy and Windows repair.</sub></td>
+<td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safe browsing, adult site protection, install receipt and Windows repair.</sub></td>
 <td width="50%"><img src="docs/screenshots/shield.png" alt="Aura Shield page"><br><sub><b>Aura Shield</b> - ads and trackers blocked in every browser, with a pause per site.</sub></td>
 </tr>
 <tr>
@@ -143,7 +150,9 @@ One small native helper (about 5-9 MB, ~0.05% of one CPU core) handles smart coo
 
 </details>
 
-## Cleans by itself
+<a id="cleans-by-itself"></a>
+
+## Automatic Windows disk cleanup
 
 On from the start, one switch turns it off. Aura cleans while you are not using the PC, in a few seconds, without opening a window.
 
@@ -158,7 +167,9 @@ On from the start, one switch turns it off. Aura cleans while you are not using 
 
 <sub>The whole Recent list is emptied only when "Clear history" is on; otherwise only entries older than 3 days go. While an installer runs, temp files wait 2 days.</sub>
 
-## Disk doctor
+<a id="disk-doctor"></a>
+
+## Disk doctor: fix 100% disk usage and slow drives
 
 Disk at 100%, or folders that open slowly? Aura looks for the real reason and says it in one sentence.
 
@@ -175,7 +186,9 @@ Disk at 100%, or folders that open slowly? Aura looks for the real reason and sa
 
 It checks once a day; you can also press **Check now**. SSDs get TRIM only, never a defrag. Hard drives use Windows' own optimiser.
 
-## Windows extras
+<a id="windows-extras"></a>
+
+## Windows extras: debloat Windows 10 and 11
 
 Windows comes with things many people never use, and some of them run all day. Aura shows them in plain words, with the memory they use right now. You choose what stays.
 
@@ -201,7 +214,9 @@ Windows comes with things many people never use, and some of them run all day. A
 
 **Honest limits.** Microsoft documents some of these settings only for Windows Pro and higher, and Windows can start a part again. Aura looks again after a switch and tells you if something still runs. After some switches, Edge and Chrome show "Managed by your organization"; that is only this setting. Some switches need Windows 11.
 
-## Safe browsing
+<a id="safe-browsing"></a>
+
+## Safe browsing: phishing and fake site protection
 
 Fake shops, copied sign-in pages, virus downloads: Aura warns you before they can do harm. It is part of Aura Shield and works while Shield is on.
 
@@ -227,6 +242,32 @@ Fake shops, copied sign-in pages, virus downloads: Aura warns you before they ca
 
 <sub>Lists: <a href="https://gitlab.com/malware-filter/phishing-filter">phishing-filter</a> and <a href="https://gitlab.com/malware-filter/urlhaus-filter">urlhaus-filter</a> by malware-filter, <a href="https://phishing.army">Phishing Army</a>, <a href="https://github.com/uBlockOrigin/uAssets">uBlock Origin badware risks</a>. Well-known sites: <a href="https://tranco-list.eu">Tranco</a>.</sub>
 
+<a id="adult-site-protection"></a>
+
+## Adult site protection: a kind porn blocker for Windows
+
+Most porn blockers show a red wall. Aura shows a real photo, one kind sentence, and a minute to breathe. No blame, no orders.
+
+<p align="center"><img src="docs/screenshots/porn-blocker-kind-page.jpg" alt="The page Aura opens in place of a porn site: a hiker on a mountain at sunrise and the words You are stronger than the next five minutes" width="92%"></p>
+
+| | What it does |
+|---|---|
+| **Closes adult sites in your browsers** | A public list of about 487,000 sites, refreshed daily. Sites that are not on it are recognised by their name or their own adult label |
+| **Keeps search clean** | Safe search stays on in Google, Bing, DuckDuckGo and Brave Search. Strict YouTube is a separate switch, because it also hides comments |
+| **Can be personal** | Add your own photo and your own sentence, from someone who believes in you |
+| **Gives a hard moment time to pass** | Switching it off takes 24 hours, and you can change your mind until then |
+| **Works for families** | With a PIN, a parent or a friend decides. If the PIN is forgotten, it takes 7 days |
+
+<p align="center"><img src="docs/screenshots/adult-sites.png" alt="Adult sites page in Aura: own photo, own words, strict YouTube and a PIN for families" width="80%"></p>
+
+**How to block porn on a Windows PC with Aura:** open **Protect**, then **Adult sites**, and press **Switch it on**. It works through Aura Shield, so the shield stays on as long as this is on.
+
+**Private.** Aura does not save or report which site was tried. The list is compared on your PC. Your browser's own history works as always.
+
+**Honest limits.** No blocker is perfect. A VPN, a phone or closing Aura gets around it, and adult posts inside normal sites such as Reddit or X can still appear. If a normal site is closed by mistake, you can ask Aura to open it after 24 hours (without a PIN). Pages that help people stop are left open.
+
+<sub>List: <a href="https://oisd.nl">OISD NSFW</a>.</sub>
+
 ---
 
 ## Install
@@ -244,6 +285,24 @@ Aura keeps itself up to date: small improvements arrive within minutes, without 
 Aura works fully offline. Only if you add your own AI key, the questions you type in Ask Aura and a few numbers about your PC go to that AI service. If you switch on **Help improve Aura** (Settings), it sends one anonymous report a week: PC model, Windows version, speed numbers, which fixes worked or failed, and Aura's own error messages - with user paths and the PC name removed. Never your name, files, apps, browsing or passwords. The data is private to the developer, kept for at most 26 reports per PC, and **Delete my shared data** removes all of it.
 
 ## FAQ
+
+<details>
+<summary><b>How do I block porn on Windows 10 or 11 for free?</b></summary>
+<br>
+Install Aura, open <b>Protect</b>, then <b>Adult sites</b>, and switch it on. It covers Chrome, Edge, Firefox and other common browsers on that PC without an extension. It cannot cover phones or a VPN.
+</details>
+
+<details>
+<summary><b>Can I use it as parental control?</b></summary>
+<br>
+For adult sites, yes: set a PIN, and only the person who knows it can switch the protection off at once. It is not a full parental control app. There are no time limits and no reports about what somebody does, on purpose.
+</details>
+
+<details>
+<summary><b>How do I debloat Windows 11 safely?</b></summary>
+<br>
+Open <b>Clean</b>, then <b>Windows extras</b>. You see what runs, how much memory it uses, and you choose. Switches can be undone, and Windows Defender and Windows Update are never touched.
+</details>
 
 <details>
 <summary><b>Will it make my PC 300% faster?</b></summary>
@@ -286,6 +345,7 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 ## What's new
 
 ### Live updates - 24 December 2026
+- **Adult site protection.** A real photo and a kind sentence in place of adult sites, with a 24-hour wait and a PIN for families. [See how it works](#adult-site-protection).
 - **Windows extras.** Switch off Copilot, ads and background parts, and remove apps that came with Windows. [See what you can switch](#windows-extras).
 - **Safe browsing.** Warns before fake and virus sites, guards your passwords, and puts a dot behind every search result. [See how it works](#safe-browsing).
 - **Install receipt.** Shows what else came with a program you installed.

@@ -253,7 +253,7 @@ Most porn blockers show a red wall. Aura shows a real photo, one kind sentence, 
 | | What it does |
 |---|---|
 | **Closes adult sites in your browsers** | A public list of about 487,000 sites, refreshed daily. Sites that are not on it are recognised by their name or their own adult label |
-| **Keeps search clean** | Safe search stays on in Google, Bing, DuckDuckGo and Brave Search. Strict YouTube is a separate switch, because it also hides comments |
+| **Keeps search clean** | Safe search stays on in Google and Bing. Strict YouTube is a separate switch, because it also hides comments |
 | **Can be personal** | Add your own photo and your own sentence, from someone who believes in you |
 | **Gives a hard moment time to pass** | Switching it off takes 24 hours, and you can change your mind until then |
 | **Works for families** | With a PIN, a parent or a friend decides. If the PIN is forgotten, it takes 7 days |

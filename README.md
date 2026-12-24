@@ -61,6 +61,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 | 📦 | **Apps** | Update all apps in one click, and uninstall cleanly - leftovers included. |
 | 🗂️ | **Storage** | Cleans by itself: temp folders every hour, Windows Disk Clean-up without its window, and browser history on close if you want it. Finds big and duplicate files (to the Recycle Bin only). |
 | 💽 | **Disk doctor** | Says in plain words why the disk is slow or at 100%, cares for the drives every week, and warns you when a drive reports that it is failing. [More](#disk-doctor). |
+| 🧹 | **Windows extras** | Switch off what you never asked for: Copilot, ads, Game Bar, background parts. Remove apps that came with Windows. [More](#windows-extras). |
 | 🌡️ | **Power & cooling** | Smart cooling on any brand, battery health over months, efficient turbo. |
 | 👀 | **Change watch** | Tells you the moment an app adds itself to startup, a service, a task or your browser. Keep it, or undo it. |
 | 🚫 | **Aura Shield** | Blocks ads, trackers and pop-ups in every browser, YouTube included. Skips sponsor segments in videos and hides sponsored posts. No extension needed. Pause it per site, or switch it off in one click. |
@@ -73,7 +74,7 @@ Everything runs on your PC. No account, no ads, no tracking. An optional, anonym
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/speed.png" alt="Speed page"><br><sub><b>Speed</b> - what slows this PC now, at startup and online.</sub></td>
-<td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, big files, what fills the drive, and the disk doctor.</sub></td>
+<td width="50%"><img src="docs/screenshots/clean.png" alt="Clean page"><br><sub><b>Clean</b> - junk, apps, Windows extras, what fills the drive, and the disk doctor.</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/screenshots/protect.png" alt="Protect page"><br><sub><b>Protect</b> - ad shield, safe browsing, install receipt, privacy and Windows repair.</sub></td>
@@ -174,6 +175,32 @@ Disk at 100%, or folders that open slowly? Aura looks for the real reason and sa
 
 It checks once a day; you can also press **Check now**. SSDs get TRIM only, never a defrag. Hard drives use Windows' own optimiser.
 
+## Windows extras
+
+Windows comes with things many people never use, and some of them run all day. Aura shows them in plain words, with the memory they use right now. You choose what stays.
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/extras.png" alt="Windows extras page: five groups of switches and the apps that came with Windows"></td>
+<td width="50%"><img src="docs/screenshots/extras-background.png" alt="Runs in the background: widgets, Game Bar, phone connection and Edge, with the memory each one uses"></td>
+</tr>
+</table>
+
+| Group | What you can switch |
+|---|---|
+| **Runs in the background** | Game Bar and recording, phone connection, Edge starting before you open it. Widgets can be removed |
+| **AI features** | Copilot, Recall and Click to Do, AI in Edge, Chrome, Paint and Notepad |
+| **Ads and tips** | Ads in Windows, Start and Edge, web results in Start search, the advertising ID |
+| **Taskbar and Start** | Start on the left or in the middle, "End task" on right-click, search and Task view buttons |
+| **Files, mouse and keys** | File endings, hidden files, the full right-click menu, mouse acceleration, the Sticky Keys pop-up |
+| **Apps that came with Windows** | Teams, To Do, Solitaire, Get Help, Dev Home and more, only if they are on your PC |
+
+**Getting it back.** Every switch can be undone. Before you remove an app, Aura tells you whether the Microsoft Store still has it.
+
+**Left alone on purpose.** Drive encryption, Windows Defender, Windows Update, drivers and the Store.
+
+**Honest limits.** Microsoft documents some of these settings only for Windows Pro and higher, and Windows can start a part again. Aura looks again after a switch and tells you if something still runs. After some switches, Edge and Chrome show "Managed by your organization"; that is only this setting. Some switches need Windows 11.
+
 ## Safe browsing
 
 Fake shops, copied sign-in pages, virus downloads: Aura warns you before they can do harm. It is part of Aura Shield and works while Shield is on.
@@ -233,7 +260,7 @@ No. Registry "cleaning" does not make Windows faster and can break apps. Aura on
 <details>
 <summary><b>Can I undo everything?</b></summary>
 <br>
-Yes - each change individually on the Undo page, or all at once with <b>Undo everything Aura did</b>. Cleaned junk files are the only exception: they were junk.
+Yes - each change individually on the Undo page, or all at once with <b>Undo everything Aura did</b>. Two exceptions: cleaned junk files stay gone, and a removed app has to be installed again.
 </details>
 
 <details>
@@ -259,6 +286,7 @@ Yes. Everything works on any Windows 10/11 PC. Some extras adapt to the hardware
 ## What's new
 
 ### Live updates - 24 December 2026
+- **Windows extras.** Switch off Copilot, ads and background parts, and remove apps that came with Windows. [See what you can switch](#windows-extras).
 - **Safe browsing.** Warns before fake and virus sites, guards your passwords, and puts a dot behind every search result. [See how it works](#safe-browsing).
 - **Install receipt.** Shows what else came with a program you installed.
 - **Disk doctor.** Finds why the disk is slow or at 100%, and cares for your drives every week. [See what it finds](#disk-doctor).
